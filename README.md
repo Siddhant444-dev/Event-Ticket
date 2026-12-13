@@ -143,4 +143,4 @@ The production build succeeds. The linter currently reports five warnings; no fr
 
 ## My AI Usage
 
-I used GitHub Copilot to generate and refine backend test cases. I ran the tests and reviewed the results. Copilot also assisted in preparing this README; no other AI-generated application-code contributions are claimed here. Before submitting, include the original, unedited AI conversation export(s) in a `prompts/` directory, as required by the assessment.
+I used GitHub Copilot to generate and refine backend test cases. I ran the tests and reviewed the results. Copilot also assisted in preparing this README; no other AI-generated application-code contributions are claimed here.
