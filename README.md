@@ -2,6 +2,8 @@
 
 Ticketly is a full-stack application for discovering upcoming events, booking tickets, and managing bookings. It includes a React single-page application and a REST API with JWT authentication, role-based admin access, and PostgreSQL persistence.
 
+Deployed Link : https://event-ticket-frontend-alpha.vercel.app/login
+
 ## Features
 
 - Register and sign in with token-based authentication.
